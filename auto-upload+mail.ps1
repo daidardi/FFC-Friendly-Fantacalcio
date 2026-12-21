@@ -18,7 +18,7 @@ $Mittente = "andi.outbox.home@gmail.com"
 
 # PASSWORD APP GMAIL
 # Inserire manualmente la password per le app Google.
-$Password = "ymdzjmluxdrjaxvf"
+$Password = "ommjtzvjrnrafony"
 
 # ============================================================
 # ELENCO DESTINATARI
